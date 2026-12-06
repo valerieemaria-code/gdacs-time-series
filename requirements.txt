@@ -1,0 +1,6 @@
+streamlit>=1.50
+statsmodels>=0.14
+scipy>=1.11
+pandas>=2.2
+numpy>=1.26
+altair>=5.0

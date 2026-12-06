@@ -1,0 +1,553 @@
+jenis,bulan,kejadian
+Earthquake,2003-01,75
+Earthquake,2003-02,83
+Earthquake,2003-03,83
+Earthquake,2003-04,83
+Earthquake,2003-05,89
+Earthquake,2003-06,82
+Earthquake,2003-07,76
+Earthquake,2003-08,70
+Earthquake,2003-09,89
+Earthquake,2003-10,86
+Earthquake,2003-11,88
+Earthquake,2003-12,90
+Earthquake,2004-01,85
+Earthquake,2004-02,84
+Earthquake,2004-03,89
+Earthquake,2004-04,90
+Earthquake,2004-05,93
+Earthquake,2004-06,83
+Earthquake,2004-07,80
+Earthquake,2004-08,89
+Earthquake,2004-09,89
+Earthquake,2004-10,93
+Earthquake,2004-11,89
+Earthquake,2004-12,97
+Earthquake,2005-01,90
+Earthquake,2005-02,93
+Earthquake,2005-03,95
+Earthquake,2005-04,96
+Earthquake,2005-05,88
+Earthquake,2005-06,85
+Earthquake,2005-07,84
+Earthquake,2005-08,82
+Earthquake,2005-09,81
+Earthquake,2005-10,89
+Earthquake,2005-11,92
+Earthquake,2005-12,91
+Earthquake,2006-01,89
+Earthquake,2006-02,88
+Earthquake,2006-03,92
+Earthquake,2006-04,95
+Earthquake,2006-05,93
+Earthquake,2006-06,89
+Earthquake,2006-07,92
+Earthquake,2006-08,94
+Earthquake,2006-09,97
+Earthquake,2006-10,91
+Earthquake,2006-11,96
+Earthquake,2006-12,97
+Earthquake,2007-01,98
+Earthquake,2007-02,100
+Earthquake,2007-03,99
+Earthquake,2007-04,97
+Earthquake,2007-05,91
+Earthquake,2007-06,89
+Earthquake,2007-07,92
+Earthquake,2007-08,94
+Earthquake,2007-09,97
+Earthquake,2007-10,89
+Earthquake,2007-11,95
+Earthquake,2007-12,97
+Earthquake,2008-01,95
+Earthquake,2008-02,99
+Earthquake,2008-03,98
+Earthquake,2008-04,94
+Earthquake,2008-05,93
+Earthquake,2008-06,98
+Earthquake,2008-07,92
+Earthquake,2008-08,97
+Earthquake,2008-09,94
+Earthquake,2008-10,97
+Earthquake,2008-11,99
+Earthquake,2008-12,93
+Earthquake,2009-01,96
+Earthquake,2009-02,97
+Earthquake,2009-03,96
+Earthquake,2009-04,100
+Earthquake,2009-05,99
+Earthquake,2009-06,100
+Earthquake,2009-07,96
+Earthquake,2009-08,99
+Earthquake,2009-09,97
+Earthquake,2009-10,98
+Earthquake,2009-11,99
+Earthquake,2009-12,97
+Earthquake,2010-01,97
+Earthquake,2010-02,97
+Earthquake,2010-03,93
+Earthquake,2010-04,99
+Earthquake,2010-05,95
+Earthquake,2010-06,89
+Earthquake,2010-07,92
+Earthquake,2010-08,98
+Earthquake,2010-09,96
+Earthquake,2010-10,98
+Earthquake,2010-11,96
+Earthquake,2010-12,99
+Earthquake,2011-01,94
+Earthquake,2011-02,98
+Earthquake,2011-03,94
+Earthquake,2011-04,92
+Earthquake,2011-05,94
+Earthquake,2011-06,93
+Earthquake,2011-07,89
+Earthquake,2011-08,79
+Earthquake,2011-09,86
+Earthquake,2011-10,92
+Earthquake,2011-11,91
+Earthquake,2011-12,93
+Earthquake,2012-01,93
+Earthquake,2012-02,91
+Earthquake,2012-03,93
+Earthquake,2012-04,94
+Earthquake,2012-05,93
+Earthquake,2012-06,90
+Earthquake,2012-07,84
+Earthquake,2012-08,80
+Earthquake,2012-09,84
+Earthquake,2012-10,90
+Earthquake,2012-11,94
+Earthquake,2012-12,93
+Earthquake,2013-01,88
+Earthquake,2013-02,90
+Earthquake,2013-03,92
+Earthquake,2013-04,93
+Earthquake,2013-05,91
+Earthquake,2013-06,88
+Earthquake,2013-07,95
+Earthquake,2013-08,93
+Earthquake,2013-09,92
+Earthquake,2013-10,92
+Earthquake,2013-11,96
+Earthquake,2013-12,91
+Earthquake,2014-01,92
+Earthquake,2014-02,93
+Earthquake,2014-03,93
+Earthquake,2014-04,94
+Earthquake,2014-05,97
+Earthquake,2014-06,93
+Earthquake,2014-07,87
+Earthquake,2014-08,88
+Earthquake,2014-09,92
+Earthquake,2014-10,88
+Earthquake,2014-11,94
+Earthquake,2014-12,95
+Earthquake,2015-01,93
+Earthquake,2015-02,94
+Earthquake,2015-03,94
+Earthquake,2015-04,95
+Earthquake,2015-05,95
+Earthquake,2015-06,87
+Earthquake,2015-07,88
+Earthquake,2015-08,88
+Earthquake,2015-09,94
+Earthquake,2015-10,88
+Earthquake,2015-11,92
+Earthquake,2015-12,92
+Earthquake,2016-01,84
+Earthquake,2016-02,94
+Earthquake,2016-03,92
+Earthquake,2016-04,94
+Earthquake,2016-05,94
+Earthquake,2016-06,90
+Earthquake,2016-07,81
+Earthquake,2016-08,85
+Earthquake,2016-09,90
+Earthquake,2016-10,94
+Earthquake,2016-11,93
+Earthquake,2016-12,92
+Earthquake,2017-01,93
+Earthquake,2017-02,94
+Earthquake,2017-03,96
+Earthquake,2017-04,94
+Earthquake,2017-05,95
+Earthquake,2017-06,90
+Earthquake,2017-07,87
+Earthquake,2017-08,81
+Earthquake,2017-09,92
+Earthquake,2017-10,96
+Earthquake,2017-11,92
+Earthquake,2017-12,94
+Flood,2009-01,4
+Flood,2009-02,3
+Flood,2009-03,4
+Flood,2009-04,0
+Flood,2009-05,1
+Flood,2009-06,0
+Flood,2009-07,4
+Flood,2009-08,1
+Flood,2009-09,3
+Flood,2009-10,2
+Flood,2009-11,1
+Flood,2009-12,3
+Flood,2010-01,3
+Flood,2010-02,3
+Flood,2010-03,7
+Flood,2010-04,1
+Flood,2010-05,4
+Flood,2010-06,10
+Flood,2010-07,7
+Flood,2010-08,1
+Flood,2010-09,3
+Flood,2010-10,1
+Flood,2010-11,3
+Flood,2010-12,0
+Flood,2011-01,5
+Flood,2011-02,1
+Flood,2011-03,5
+Flood,2011-04,7
+Flood,2011-05,4
+Flood,2011-06,7
+Flood,2011-07,5
+Flood,2011-08,15
+Flood,2011-09,2
+Flood,2011-10,3
+Flood,2011-11,6
+Flood,2011-12,2
+Flood,2012-01,4
+Flood,2012-02,5
+Flood,2012-03,4
+Flood,2012-04,6
+Flood,2012-05,3
+Flood,2012-06,6
+Flood,2012-07,12
+Flood,2012-08,12
+Flood,2012-09,10
+Flood,2012-10,4
+Flood,2012-11,3
+Flood,2012-12,1
+Flood,2013-01,5
+Flood,2013-02,6
+Flood,2013-03,5
+Flood,2013-04,5
+Flood,2013-05,7
+Flood,2013-06,4
+Flood,2013-07,1
+Flood,2013-08,1
+Flood,2013-09,2
+Flood,2013-10,2
+Flood,2013-11,2
+Flood,2013-12,5
+Flood,2014-01,5
+Flood,2014-02,4
+Flood,2014-03,3
+Flood,2014-04,4
+Flood,2014-05,2
+Flood,2014-06,6
+Flood,2014-07,6
+Flood,2014-08,8
+Flood,2014-09,4
+Flood,2014-10,7
+Flood,2014-11,4
+Flood,2014-12,3
+Flood,2015-01,3
+Flood,2015-02,5
+Flood,2015-03,4
+Flood,2015-04,4
+Flood,2015-05,4
+Flood,2015-06,10
+Flood,2015-07,7
+Flood,2015-08,2
+Flood,2015-09,1
+Flood,2015-10,8
+Flood,2015-11,5
+Flood,2015-12,6
+Flood,2016-01,11
+Flood,2016-02,3
+Flood,2016-03,6
+Flood,2016-04,4
+Flood,2016-05,3
+Flood,2016-06,8
+Flood,2016-07,9
+Flood,2016-08,3
+Flood,2016-09,2
+Flood,2016-10,4
+Flood,2016-11,4
+Flood,2016-12,7
+Flood,2017-01,6
+Flood,2017-02,5
+Flood,2017-03,2
+Flood,2017-04,4
+Flood,2017-05,3
+Flood,2017-06,8
+Flood,2017-07,3
+Flood,2017-08,10
+Flood,2017-09,1
+Flood,2017-10,0
+Flood,2017-11,3
+Flood,2017-12,1
+Flood,2018-01,3
+Flood,2018-02,2
+Flood,2018-03,4
+Flood,2018-04,2
+Flood,2018-05,6
+Flood,2018-06,0
+Flood,2018-07,2
+Flood,2018-08,2
+Flood,2018-09,0
+Flood,2018-10,1
+Flood,2018-11,0
+Flood,2018-12,0
+Flood,2019-01,3
+Flood,2019-02,2
+Flood,2019-03,3
+Flood,2019-04,1
+Flood,2019-05,4
+Flood,2019-06,4
+Flood,2019-07,9
+Flood,2019-08,9
+Flood,2019-09,9
+Flood,2019-10,13
+Flood,2019-11,9
+Flood,2019-12,9
+Flood,2020-01,6
+Flood,2020-02,6
+Flood,2020-03,8
+Flood,2020-04,12
+Flood,2020-05,4
+Flood,2020-06,7
+Flood,2020-07,13
+Flood,2020-08,6
+Flood,2020-09,5
+Flood,2020-10,2
+Flood,2020-11,9
+Flood,2020-12,6
+Flood,2021-01,11
+Flood,2021-02,7
+Flood,2021-03,2
+Flood,2021-04,9
+Flood,2021-05,10
+Flood,2021-06,15
+Flood,2021-07,7
+Flood,2021-08,9
+Flood,2021-09,3
+Flood,2021-10,2
+Flood,2021-11,5
+Flood,2021-12,15
+Flood,2022-01,6
+Flood,2022-02,1
+Flood,2022-03,0
+Flood,2022-04,5
+Flood,2022-05,12
+Flood,2022-06,6
+Flood,2022-07,2
+Flood,2022-08,5
+Flood,2022-09,6
+Flood,2022-10,0
+Flood,2022-11,2
+Flood,2022-12,7
+Flood,2023-01,2
+Flood,2023-02,1
+Flood,2023-03,2
+Flood,2023-04,2
+Flood,2023-05,4
+Flood,2023-06,4
+Flood,2023-07,3
+Flood,2023-08,0
+Flood,2023-09,3
+Flood,2023-10,10
+Flood,2023-11,11
+Flood,2023-12,7
+Flood,2024-01,7
+Flood,2024-02,5
+Flood,2024-03,12
+Flood,2024-04,13
+Flood,2024-05,12
+Flood,2024-06,8
+Flood,2024-07,5
+Flood,2024-08,10
+Flood,2024-09,7
+Flood,2024-10,7
+Flood,2024-11,11
+Flood,2024-12,0
+Flood,2025-01,11
+Flood,2025-02,15
+Flood,2025-03,9
+Flood,2025-04,14
+Flood,2025-05,6
+Flood,2025-06,16
+Tropical Cyclone,2011-01,0
+Tropical Cyclone,2011-02,0
+Tropical Cyclone,2011-03,0
+Tropical Cyclone,2011-04,0
+Tropical Cyclone,2011-05,1
+Tropical Cyclone,2011-06,0
+Tropical Cyclone,2011-07,5
+Tropical Cyclone,2011-08,6
+Tropical Cyclone,2011-09,7
+Tropical Cyclone,2011-10,1
+Tropical Cyclone,2011-11,2
+Tropical Cyclone,2011-12,3
+Tropical Cyclone,2012-01,2
+Tropical Cyclone,2012-02,2
+Tropical Cyclone,2012-03,1
+Tropical Cyclone,2012-04,0
+Tropical Cyclone,2012-05,4
+Tropical Cyclone,2012-06,4
+Tropical Cyclone,2012-07,3
+Tropical Cyclone,2012-08,7
+Tropical Cyclone,2012-09,5
+Tropical Cyclone,2012-10,4
+Tropical Cyclone,2012-11,2
+Tropical Cyclone,2012-12,4
+Tropical Cyclone,2013-01,3
+Tropical Cyclone,2013-02,3
+Tropical Cyclone,2013-03,0
+Tropical Cyclone,2013-04,1
+Tropical Cyclone,2013-05,1
+Tropical Cyclone,2013-06,5
+Tropical Cyclone,2013-07,4
+Tropical Cyclone,2013-08,6
+Tropical Cyclone,2013-09,5
+Tropical Cyclone,2013-10,6
+Tropical Cyclone,2013-11,2
+Tropical Cyclone,2013-12,4
+Tropical Cyclone,2014-01,2
+Tropical Cyclone,2014-02,2
+Tropical Cyclone,2014-03,2
+Tropical Cyclone,2014-04,1
+Tropical Cyclone,2014-05,1
+Tropical Cyclone,2014-06,0
+Tropical Cyclone,2014-07,6
+Tropical Cyclone,2014-08,3
+Tropical Cyclone,2014-09,4
+Tropical Cyclone,2014-10,5
+Tropical Cyclone,2014-11,2
+Tropical Cyclone,2014-12,2
+Tropical Cyclone,2015-01,4
+Tropical Cyclone,2015-02,1
+Tropical Cyclone,2015-03,1
+Tropical Cyclone,2015-04,1
+Tropical Cyclone,2015-05,1
+Tropical Cyclone,2015-06,3
+Tropical Cyclone,2015-07,5
+Tropical Cyclone,2015-08,10
+Tropical Cyclone,2015-09,5
+Tropical Cyclone,2015-10,4
+Tropical Cyclone,2015-11,3
+Tropical Cyclone,2015-12,2
+Tropical Cyclone,2016-01,2
+Tropical Cyclone,2016-02,2
+Tropical Cyclone,2016-03,2
+Tropical Cyclone,2016-04,2
+Tropical Cyclone,2016-05,1
+Tropical Cyclone,2016-06,1
+Tropical Cyclone,2016-07,6
+Tropical Cyclone,2016-08,7
+Tropical Cyclone,2016-09,7
+Tropical Cyclone,2016-10,2
+Tropical Cyclone,2016-11,3
+Tropical Cyclone,2016-12,1
+Tropical Cyclone,2017-01,1
+Tropical Cyclone,2017-02,1
+Tropical Cyclone,2017-03,2
+Tropical Cyclone,2017-04,2
+Tropical Cyclone,2017-05,2
+Tropical Cyclone,2017-06,2
+Tropical Cyclone,2017-07,9
+Tropical Cyclone,2017-08,8
+Tropical Cyclone,2017-09,4
+Tropical Cyclone,2017-10,3
+Tropical Cyclone,2017-11,2
+Tropical Cyclone,2017-12,2
+Tropical Cyclone,2018-01,2
+Tropical Cyclone,2018-02,0
+Tropical Cyclone,2018-03,5
+Tropical Cyclone,2018-04,2
+Tropical Cyclone,2018-05,2
+Tropical Cyclone,2018-06,4
+Tropical Cyclone,2018-07,6
+Tropical Cyclone,2018-08,5
+Tropical Cyclone,2018-09,8
+Tropical Cyclone,2018-10,2
+Tropical Cyclone,2018-11,1
+Tropical Cyclone,2018-12,3
+Tropical Cyclone,2019-01,1
+Tropical Cyclone,2019-02,3
+Tropical Cyclone,2019-03,1
+Tropical Cyclone,2019-04,2
+Tropical Cyclone,2019-05,0
+Tropical Cyclone,2019-06,3
+Tropical Cyclone,2019-07,3
+Tropical Cyclone,2019-08,3
+Tropical Cyclone,2019-09,4
+Tropical Cyclone,2019-10,5
+Tropical Cyclone,2019-11,2
+Tropical Cyclone,2019-12,3
+Tropical Cyclone,2020-01,0
+Tropical Cyclone,2020-02,2
+Tropical Cyclone,2020-03,0
+Tropical Cyclone,2020-04,1
+Tropical Cyclone,2020-05,2
+Tropical Cyclone,2020-06,2
+Tropical Cyclone,2020-07,3
+Tropical Cyclone,2020-08,7
+Tropical Cyclone,2020-09,3
+Tropical Cyclone,2020-10,5
+Tropical Cyclone,2020-11,1
+Tropical Cyclone,2020-12,1
+Tropical Cyclone,2021-01,5
+Tropical Cyclone,2021-02,1
+Tropical Cyclone,2021-03,0
+Tropical Cyclone,2021-04,0
+Tropical Cyclone,2021-05,2
+Tropical Cyclone,2021-06,2
+Tropical Cyclone,2021-07,2
+Tropical Cyclone,2021-08,1
+Tropical Cyclone,2021-09,4
+Tropical Cyclone,2021-10,0
+Tropical Cyclone,2021-11,1
+Tropical Cyclone,2021-12,1
+Tropical Cyclone,2022-01,2
+Tropical Cyclone,2022-02,0
+Tropical Cyclone,2022-03,0
+Tropical Cyclone,2022-04,0
+Tropical Cyclone,2022-05,1
+Tropical Cyclone,2022-06,2
+Tropical Cyclone,2022-07,0
+Tropical Cyclone,2022-08,0
+Tropical Cyclone,2022-09,4
+Tropical Cyclone,2022-10,0
+Tropical Cyclone,2022-11,0
+Tropical Cyclone,2022-12,0
+Tropical Cyclone,2023-01,0
+Tropical Cyclone,2023-02,1
+Tropical Cyclone,2023-03,0
+Tropical Cyclone,2023-04,0
+Tropical Cyclone,2023-05,0
+Tropical Cyclone,2023-06,0
+Tropical Cyclone,2023-07,2
+Tropical Cyclone,2023-08,1
+Tropical Cyclone,2023-09,2
+Tropical Cyclone,2023-10,1
+Tropical Cyclone,2023-11,0
+Tropical Cyclone,2023-12,1
+Tropical Cyclone,2024-01,3
+Tropical Cyclone,2024-02,0
+Tropical Cyclone,2024-03,0
+Tropical Cyclone,2024-04,0
+Tropical Cyclone,2024-05,2
+Tropical Cyclone,2024-06,1
+Tropical Cyclone,2024-07,0
+Tropical Cyclone,2024-08,0
+Tropical Cyclone,2024-09,4
+Tropical Cyclone,2024-10,1
+Tropical Cyclone,2024-11,2
+Tropical Cyclone,2024-12,0
+Tropical Cyclone,2025-01,2
+Tropical Cyclone,2025-02,4
+Tropical Cyclone,2025-03,2
+Tropical Cyclone,2025-04,0
+Tropical Cyclone,2025-05,1
+Tropical Cyclone,2025-06,2
